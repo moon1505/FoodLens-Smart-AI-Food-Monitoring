@@ -1,0 +1,4 @@
+PySide6>=6.5
+opencv-python-headless>=4.8
+google-generativeai>=0.8
+numpy>=1.24
